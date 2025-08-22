@@ -1,0 +1,46 @@
+
+body {
+    background-image: url(https://media.gettyimages.com/id/1394027708/video/smoke-clears-in-the-spotlight-on-dark-background-4k.jpg?s=640x640&k=20&c=pjV8FmYh2rSdx6Mr9ar4TmHmM-7T169sZnR10_KMClo=); /* Use the downloaded image or its URL */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    color: #f0e6e6; /* Soft light text for contrast */
+}
+
+/* Heading (h1) */
+h1 {
+    text-align: center;
+    background-color: #2c001e; /* Dark blood‑red (HEX) */
+    font-family: 'UnifrakturCook', cursive;
+    border: 2px dotted blue;
+    padding: 10px 15px;
+    width: 250px;
+    margin: 0 auto 20px auto; /* Center horizontally, 20px bottom margin */
+    color: #ff0000; /* Bright red text for dramatic effect */
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Paragraph (p) */
+p {
+    text-align: justify;
+    font-style: italic;
+    background-color: hsl(0, 0%, 15%); /* Very dark gray (HSL) */
+    padding: 20px;
+    width: 500px;
+    border-top: 3px solid black;
+    border-right: 3px dashed black;
+    border-bottom: 3px dotted black;
+    border-left: 3px double black;
+    margin: 0 auto; /* Center horizontally */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+/* Span within paragraph */
+span {
+    font-weight: bold;
+    font-style: italic;
+    color: rgb(255, 69, 0); /* Fiery orange-red (RGB) */
+    margin-left: 5px;
+    margin-right: 5px;
+}
